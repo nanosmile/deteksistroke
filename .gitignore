@@ -1,0 +1,30 @@
+# Environment & Secrets
+.env
+.env.local
+.env*.local
+backend/.env
+frontend/.env.local
+
+# Node / Next.js
+node_modules/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Local SQLite DB fallback
+database/app.db
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/

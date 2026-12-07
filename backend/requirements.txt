@@ -1,0 +1,15 @@
+flask==3.1.0
+flask-cors==5.0.0
+flask-sqlalchemy==3.1.1
+pymysql==1.1.1
+python-dotenv==1.0.1
+scikit-learn==1.6.1
+imbalanced-learn==0.13.0
+shap==0.46.0
+pandas==2.2.3
+numpy==2.0.2
+joblib==1.4.2
+google-auth==2.38.0
+pyjwt==2.10.1
+requests==2.32.3
+gunicorn==23.0.0
