@@ -54,6 +54,20 @@ Proyek ini merupakan hasil penelitian **Program Studi Teknologi Informasi, Unive
 
 ---
 
+## 📸 Tampilan Antarmuka (Screenshots)
+
+| Halaman Login & Depan | Halaman Beranda | Input Data Diri & Kesehatan |
+| :---: | :---: | :---: |
+| ![Halaman Depan](screenshot/1.hal%20depan.png) | ![Halaman Awal](screenshot/2.halaman%20awal.png) | ![Isian Data](screenshot/3.isian%20data.png) |
+
+| Gaya Hidup | Hasil Skrining & SHAP | Edukasi & Riwayat |
+| :---: | :---: | :---: |
+| ![Gaya Hidup](screenshot/5.gaya%20hidup.png) | ![Hasil Screening](screenshot/6.hasil%20screening.png) | ![Edukasi](screenshot/7.edukasi.png) |
+
+Seluruh tangkapan layar lengkap tersedia di folder [`screenshot/`](screenshot/).
+
+---
+
 ## 🛠️ Arsitektur & Teknologi
 
 | Lapisan | Teknologi | Peran |
