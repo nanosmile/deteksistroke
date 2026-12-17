@@ -10,7 +10,8 @@
 
 **DeteksiStroke** adalah platform web deteksi dini risiko stroke berbasis kecerdasan buatan (*Machine Learning* **Random Forest** dan *Explainable AI* **SHAP**) yang dirancang khusus mengacu pada prinsip **ergonomi kognitif lansia** serta mendukung kegiatan skrining lapangan oleh **Kader 'Aisyiyah**.
 
-Proyek ini merupakan hasil penelitian **Program Studi Teknologi Informasi, Universitas 'Aisyiyah (UNISA) Yogyakarta** yang melalui tiga iterasi perancangan UI/UX dan validasi *expert reviewer* (dosen Prodi Teknologi Informasi UNISA Yogyakarta dan praktisi kesehatan).
+Proyek ini merupakan hasil penelitian **Program Studi Teknologi Informasi, Universitas 'Aisyiyah (UNISA) Yogyakarta** yang melalui tiga iterasi perancangan UI/UX dan validasi *expert reviewer*. 
+**Peneliti Utama / Pengembang**: Tri Suwarno, S.Kom., M.Kom.
 
 ---
 
